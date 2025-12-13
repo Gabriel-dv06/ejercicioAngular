@@ -1,0 +1,7 @@
+<h2>Carrito de Compras</h2>
+
+<ul class="list-group">
+  <li class="list-group-item" *ngFor="let p of carritoService.obtener()">
+    {{ p.nombre }} - S/ {{ p.precio }}
+  </li>
+</ul>

@@ -1,0 +1,16 @@
+<h2>Catálogo de Productos</h2>
+
+<div class="row">
+  <div class="col-md-4" *ngFor="let p of productos">
+    <div class="card mb-3">
+      <img [src]="p.imagen" class="card-img-top">
+      <div class="card-body">
+        <h5>{{ p.nombre }}</h5>
+        <p>S/ {{ p.precio }}</p>
+        <button class="btn btn-primary" (click)="comprar(p)">
+          Comprar
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

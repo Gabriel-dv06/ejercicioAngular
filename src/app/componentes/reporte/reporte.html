@@ -1,0 +1,12 @@
+<h2>Reporte de Productos Comprados</h2>
+
+<table class="table table-bordered">
+  <tr>
+    <th>Producto</th>
+    <th>Precio</th>
+  </tr>
+  <tr *ngFor="let p of compras">
+    <td>{{ p.nombre }}</td>
+    <td>S/ {{ p.precio }}</td>
+  </tr>
+</table>
